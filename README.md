@@ -1,10 +1,8 @@
-# 😴 Sleep Apnea Monitor — Arduino Project
+#  Sleep Apnea Monitoring device ( Arduino)
 
-A DIY sleep monitor that detects snoring, low oxygen, and zero movement — then BUZZES you awake if something's wrong.
+Arduino sleep apnea monitor using MAX30100, MPU6050 & sound sensor for real-time detection and alert.
 
----
-
-## 🧠 What Does It Do?
+## What Does It Do?
 
 | Sensor | What it checks |
 |--------|---------------|
@@ -15,15 +13,15 @@ A DIY sleep monitor that detects snoring, low oxygen, and zero movement — then
 
 ---
 
-## ⚠️ Alert Triggers
+##  Alert Triggers
 
-- 🔴 **Low IR reading** → possible low oxygen (apnea warning)
-- 😤 **Sound > 600** → snoring detected
-- 🚨 **No movement + low IR** → WAKE UP alarm fires
+-  **Low IR reading** → possible low oxygen (apnea warning)
+-  **Sound > 600** → snoring detected
+-  **No movement + low IR** → WAKE UP alarm fires
 
 ---
 
-## 🛒 Hardware You Need
+##  Hardware You Need
 
 - Arduino Uno (or compatible)
 - MAX30100 Pulse Oximeter Sensor
@@ -34,7 +32,7 @@ A DIY sleep monitor that detects snoring, low oxygen, and zero movement — then
 
 ---
 
-## 🔌 Wiring
+##  Wiring
 
 | Component | Arduino Pin |
 |-----------|------------|
@@ -51,7 +49,7 @@ A DIY sleep monitor that detects snoring, low oxygen, and zero movement — then
 
 ---
 
-## 💻 How To Upload The Code
+##  How To Upload The Code
 
 1. Install [Arduino IDE](https://www.arduino.cc/en/software)
 2. Open `sleep_monitor.ino`
@@ -62,7 +60,7 @@ A DIY sleep monitor that detects snoring, low oxygen, and zero movement — then
 
 ---
 
-## 📊 Serial Monitor Output Example
+##  Serial Monitor Output Example
 
 ```
 IR: 32000 | Movement: 0.98 | Sound: 320
@@ -74,7 +72,7 @@ ALERT: No movement + low IR - wake up!
 
 ---
 
-## 📁 Project Structure
+##  Project Structure
 
 ```
 sleep-apnea-monitor/
@@ -84,12 +82,9 @@ sleep-apnea-monitor/
 
 ---
 
-## 🛠️ Libraries Used
+## Libraries Used
 
 - `Wire.h` — built into Arduino IDE (no install needed)
 
 ---
 
-## 👤 Author
-
-Made with ❤️ for better sleep monitoring.
